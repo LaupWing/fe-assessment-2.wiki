@@ -5,3 +5,12 @@ Here you can find my documentation about the diffrent javascript concepts for th
 > When I'm single, I want to signup for an dating site easily and give my preference, So i can find my true love.
 
 ## Table of contents
+
+## Hoisting
+The real world definition of hoisting is to "raise" something. Well in javascript is hoisting something equalivant to that. Code usually read from top of the document to the bottom. So if you use some variable that is defined below where you use it at, it will cause you an error. 
+
+**_Error: variable is not defined before using_**
+```js
+console.log(`${teacher} give me sufficient grade`) // teacher is undefined
+const teacher = 'Janno'
+```
