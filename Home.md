@@ -37,6 +37,6 @@ Well arrow functions are usually stored in a variable so the rules of a variable
 
 **_Error: variable is not defined before using_**
 ```js
-console.log(`${teacher} give me sufficient grade`) // teacher is undefined
+getGrade() // getGrade is undefined
 const getGrade= ()=> console.log('ONVOLDOENDE!!!)
 ```
