@@ -42,3 +42,23 @@ const getGrade= ()=> console.log('ONVOLDOENDE!!!)
 ```
 
 ### Hoisting: var
+Hoisting with variables is a weird one. In the older version of javascript where you would only use the `var` keyword to declare your variables, if you would use an variable before defining it, it would not throw an error. 
+```js
+console.log(teacher) // undefined
+var teacher = 'Janno'
+``` 
+It will only throw an undefined. This is because variables with they keyword `var` will get hoisted to the top with a value of undefined. In this little example below nowhere in the scope and global scope is the variable `hoisted` defined except for in the if block. As you can see the if block will only be executed when the `hoisted` variable is falsy aka not defined, but it still executes it! Why? Because of `var` hoisting
+```js
+function test(){
+    if(!hoisted){
+        console.log(hoisted)
+        var hoisted = 'this is getting hoisted with value of "undefined"'
+        console.log(hoisted)
+    }
+    console.log('runned test')
+}
+// OUTPUT
+// undefined
+// 'this is getting hoisted with value of "undefined"'
+// 'runned test'
+```
