@@ -20,3 +20,15 @@ const teacher = 'Janno'
 const teacher = 'Janno'
 console.log(`${teacher} give me sufficient grade`) // teacher is undefined
 ```
+There are a few exceptions to this rule mainly functions but also `var` keyword for some weird reason. (as far as I know)
+### Hoisting: functions
+Functions are getting hoised in Javascript. What do I mean with this? Well the javascript engine reads your code and will raise (hoise) your functions to the top of the file. This means when you define your functions below where you use them it will work (unlike variables, which will cause errors).
+
+**_Works: Function Hoisting_**
+```js
+getGrade()
+
+function getGrade(){
+  console.log('ONVOLDOENDE!!!')
+}
+```
