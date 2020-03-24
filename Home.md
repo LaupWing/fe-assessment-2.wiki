@@ -14,3 +14,9 @@ The real world definition of hoisting is to "raise" something. Well in javascrip
 console.log(`${teacher} give me sufficient grade`) // teacher is undefined
 const teacher = 'Janno'
 ```
+
+**_Works: variable is defined before using_**
+```js
+const teacher = 'Janno'
+console.log(`${teacher} give me sufficient grade`) // teacher is undefined
+```
