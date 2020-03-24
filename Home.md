@@ -11,14 +11,14 @@ The real world definition of hoisting is to "raise" something. Well in javascrip
 
 **_Error: variable is not defined before using_**
 ```js
-console.log(`${teacher} give me sufficient grade`) // teacher is undefined
+console.log(`${teacher} give me sufficient grade`) // teacher is has to be defined before using
 const teacher = 'Janno'
 ```
 
 **_Works: variable is defined before using_**
 ```js
 const teacher = 'Janno'
-console.log(`${teacher} give me sufficient grade`) // teacher is undefined
+console.log(`${teacher} give me sufficient grade`) // teacher is has to be defined before using
 ```
 There are a few exceptions to this rule mainly functions but also `var` keyword for some weird reason. (as far as I know)
 ### Hoisting: functions
@@ -37,6 +37,8 @@ Well arrow functions are usually stored in a variable so the rules of a variable
 
 **_Error: variable is not defined before using_**
 ```js
-getGrade() // getGrade is undefined
+getGrade()
 const getGrade= ()=> console.log('ONVOLDOENDE!!!)
 ```
+
+### Hoisting: var
