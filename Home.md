@@ -32,3 +32,11 @@ function getGrade(){
   console.log('ONVOLDOENDE!!!')
 }
 ```
+#### And Arrow Functions?
+Well arrow functions are usually stored in a variable so the rules of a variable applies here... So you have to define it first before using it!
+
+**_Error: variable is not defined before using_**
+```js
+console.log(`${teacher} give me sufficient grade`) // teacher is undefined
+const getGrade= ()=> console.log('ONVOLDOENDE!!!)
+```
