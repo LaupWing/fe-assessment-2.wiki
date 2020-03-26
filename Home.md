@@ -84,6 +84,8 @@ sayMyNameSayMyName() // logs out Janno
 But a very big downside of using to many global variables are name collisions. Maybe you want to use a variable called `name` in some other functions? This will lead to unexpected outcomes. 
 
 By creating a function, if statemtents or forEach loops (basically almost everything with the use of curly braces {}), you will automatically create a new scope. In that newly created scope only that scope and the scopes inside it has acces to the variables that you define in there. You can think as the global scope as your universe but now you are creating your own planets. 
+
+_**universe:** universe (global scope) and plantes (local scope)_
 ```js
 // the universe aka global scope
 
@@ -96,12 +98,21 @@ function planetScope(){
 ### Local Scope
 By creating a function you will create a local scope. In this scope only the function has acces to its variables and the functions within this function (lexical scope). In your local scope you have acces to the variables from the global scope but not vice versa. So your global scope doesnt have acces to your local scope variables.
 
+_**global variables:** local scope has acces to global variables_
 ```js
 const a = 'a'
 
 function localScope(){
-   console.log(a)
+   console.log(a) // can log a because it is defined in global scope
 }
+```
+
+_**local variables:** global scope has not access to local variables_
+```js
+function localScope(){
+   const b = 'b'
+}
+console.log(b) // cannot log b because it is defined in local scope
 ```
 
  
