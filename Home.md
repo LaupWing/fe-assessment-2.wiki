@@ -64,4 +64,20 @@ function test(){
 ```
 #### Sources
 * Hoisting. (2020, March 9). Retrieved from https://developer.mozilla.org/en-US/docs/Glossary/Hoisting
+
 ## Scope
+Scope is the current context of the code execution. In which values and variables are visible for that particular code execution. So in short what variables your code at that moment have acces to. 
+
+When you define a variable on the root of your file, it will be accesible for every function (scope). 
+```js
+const name = 'Janno'
+function sayMyNameSayMyName(){
+  console.log(name)
+}
+sayMyNameSayMyName() // logs out Janno
+```
+But a very big downside of using to many global variables are name collisions. Maybe you want to use a variable called `name` in some other functions? This will lead to unexpected outcomes. 
+
+
+
+ 
