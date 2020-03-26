@@ -67,7 +67,7 @@ function test(){
 // 'runned test'
 ```
 
-### Hoisting: using not defined variables
+### Hoisting: using un declared variables
 When you have not defined a variable in the current scope you are using it in neither in global scope. Javascript will create that variable in the global scope. 
 What the javascript engine does is search for a declaration in the current scope you are using that variable, if it cannot find it there it will move up one level and search it there. If the engine searches all the way through the global scope and doesnt find it there it will create that variable on the global level.
 
