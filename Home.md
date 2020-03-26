@@ -83,6 +83,8 @@ console.log(x) // this is possible because x is used without ever delaring it, t
 #### Sources
 * _Hoisting. (2020, March 9). Retrieved from https://developer.mozilla.org/en-US/docs/Glossary/Hoisting_
 * _Colt Steele. (2018, December 6). WTF Is JavaScript Variable Hoisting. Retrieved from https://www.youtube.com/watch?v=j-9_15QBW2s_
+* _Steve Griffith. (2019, September 24). Hoisting with var vs let (and const). Retrieved from https://www.youtube.com/watch?v=cHyydUnsaWI_
+
 ## Scope
 Scope is the current context of the code execution. In which values and variables are visible for that particular code execution. So in short what variables your code at that moment have acces to. 
 
