@@ -80,11 +80,11 @@ sayMyNameSayMyName() // logs out Janno
 But a very big downside of using to many global variables are name collisions. Maybe you want to use a variable called `name` in some other functions? This will lead to unexpected outcomes. 
 
 By creating a function, if statemtents or forEach loops (basically almost everything with the use of curly braces {}), you will automatically create a new scope. In that newly created scope only that scope and the scopes inside it has acces to the variables that you define in there. You can think as the global scope as your universe but now you are creating your own planets. 
-```
-// global scope
+```js
+// the universe aka global scope
 
-function localScope(){
-   // local scope
+function planetScope(){
+   // planet aka local scope
 }
 
 ```
