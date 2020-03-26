@@ -63,5 +63,5 @@ function test(){
 // 'runned test'
 ```
 #### Sources
-Hoisting. (2020, March 9). Retrieved from https://developer.mozilla.org/en-US/docs/Glossary/Hoisting
+* Hoisting. (2020, March 9). Retrieved from https://developer.mozilla.org/en-US/docs/Glossary/Hoisting
 ## Scope
