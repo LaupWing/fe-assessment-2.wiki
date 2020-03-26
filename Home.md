@@ -32,8 +32,8 @@ function getGrade(){
   console.log('ONVOLDOENDE!!!')
 }
 ```
-#### And Arrow Functions?
-Well arrow functions are usually stored in a variable so the rules of a variable applies here... So you have to define it first before using it!
+#### And functions expressions?
+Well functions expressions are usually stored in a variable so the rules of a variable applies here... So you have to define it first before using it!
 
 _**Error:** variable is not defined before using_
 ```js
@@ -66,6 +66,20 @@ function test(){
 // 'this is getting hoisted with value of "undefined"'
 // 'runned test'
 ```
+
+### Hoisting: using not defined variables
+When you have not defined a variable in the current scope you are using it in neither in global scope. Javascript will create that variable in the global scope. 
+What the javascript engine does is search for a declaration in the current scope you are using that variable, if it cannot find it there it will move up one level and search it there. If the engine searches all the way through the global scope and doesnt find it there it will create that variable on the global level.
+
+_**using undeclared variable:** the undeclared variable will be created in global scope_
+```js
+function test(){
+    x = 'test'
+}
+test()
+console.log(x) // this is possible because x is used without ever delaring it, therefore the eninge created this var in global
+```
+
 #### Sources
 * _Hoisting. (2020, March 9). Retrieved from https://developer.mozilla.org/en-US/docs/Glossary/Hoisting_
 * _Colt Steele. (2018, December 6). WTF Is JavaScript Variable Hoisting. Retrieved from https://www.youtube.com/watch?v=j-9_15QBW2s_
