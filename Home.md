@@ -43,11 +43,15 @@ const getGrade= ()=> console.log('ONVOLDOENDE!!!)
 
 ### Hoisting: var
 Hoisting with variables is a weird one. In the older version of javascript where you would only use the `var` keyword to declare your variables, if you would use an variable before defining it, it would not throw an error. 
+
+_**Not an Error but undefined:** variable has undefined as value instead of giving error_
 ```js
 console.log(teacher) // undefined
 var teacher = 'Janno'
 ``` 
 It will only throw an undefined. This is because variables with they keyword `var` will get hoisted to the top with a value of undefined. In this little example below nowhere in the scope and global scope is the variable `hoisted` defined except for in the if block. As you can see the if block will only be executed when the `hoisted` variable is falsy aka not defined, but it still executes it! Why? Because of `var` hoisting
+
+_**variable exists:** variable exists even though it isnt defined yet_
 ```js
 function test(){
     if(!hoisted){
@@ -90,6 +94,14 @@ function planetScope(){
 ```
 
 ### Local Scope
-By creating a function you will create a local scope. In this scope only the function has acces to its variables and the functions within this function (lexical scope).
+By creating a function you will create a local scope. In this scope only the function has acces to its variables and the functions within this function (lexical scope). In your local scope you have acces to the variables from the global scope but not vice versa. So your global scope doesnt have acces to your local scope variables.
+
+```js
+const a = 'a'
+
+function localScope(){
+   console.log(a)
+}
+```
 
  
