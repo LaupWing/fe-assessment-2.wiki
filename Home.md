@@ -68,7 +68,7 @@ function test(){
 ```
 #### Sources
 * _Hoisting. (2020, March 9). Retrieved from https://developer.mozilla.org/en-US/docs/Glossary/Hoisting_
-
+* _Colt Steele. (2018, December 6). WTF Is JavaScript Variable Hoisting. Retrieved from https://www.youtube.com/watch?v=j-9_15QBW2s_
 ## Scope
 Scope is the current context of the code execution. In which values and variables are visible for that particular code execution. So in short what variables your code at that moment have acces to. 
 
