@@ -231,3 +231,12 @@ console.log(window.a) // 1
 ### `new` keyword
 When creating a class object with the `new` key word, javascripts creates a new object in the background and therefore changes the context of `this`. By using the class instance as the context.
 
+### `this` in the event function
+When assigning an function to an event. The context of `this` will be changed to the element that triggers that event.
+
+_**event function:** context of this in the function is the element_
+```js
+document.querySelector('#fakebox-input').addEventListener('click', test)
+
+function test (){console.log(this)} // this is now the #fakebox-input element
+```
