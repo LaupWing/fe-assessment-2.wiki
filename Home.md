@@ -227,3 +227,7 @@ const a = 1;
 console.log(this.a) // 1
 console.log(window.a) // 1
 ```
+
+### `new` keyword
+When creating a class object with the `new` key word, javascripts creates a new object in the background and therefore changes the context of `this`. By using the class instance as the context.
+
