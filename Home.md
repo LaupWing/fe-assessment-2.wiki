@@ -214,3 +214,16 @@ export default class ProgressBar{
 #### Sources 
 * _LearnCode.academy. (2014b, July 24). Javascript Scope Tutorial - What Makes Javascript Weird...and Awesome Pt 4. Retrieved from https://www.youtube.com/watch?v=SBwoFkRjZvE_
 * _Scope. (2020, February 12). Retrieved from https://developer.mozilla.org/en-US/docs/Glossary/Scope_
+
+## Context
+Context is equal what the value of `this` is in the current context of your code that is running.
+
+### `this` Global Scope
+By default if you console.log `this` in your global scope you will log out the window object. If you create an variable in the global scope in the background it attaches that variable to the window object. And if you gonna use that variable somewhere, javascripts just pasted the `window`. in front of it.
+
+_**window object:** variable gets attached to the window object on global scope_
+```js
+const a = 1;
+console.log(this.a) // 1
+console.log(window.a) // 1
+```
