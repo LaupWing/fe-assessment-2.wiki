@@ -17,6 +17,11 @@ Here you can find my documentation about the diffrent javascript concepts for th
   * [Scope in my own project](#scope-in-my-own-project)
   * [Sources Scope](#sources-scope)
 * [Context](#context)
+  * [`this` Global Scope](#this-global-scope)
+  * [`new` keyword](#new-keyword)
+  * [`this` in the event function](#this-in-the-event-function)
+  * [`bind`, `call` and `apply`](#bind-call-and-apply)
+  * [Context in my project](#context-in-my-project)
 ## Hoisting
 The real world definition of hoisting is to "raise" something. Well in javascript is hoisting something equalivant to that. Code usually read from top of the document to the bottom. So if you use some variable that is defined below where you use it at, it will cause you an error. 
 
