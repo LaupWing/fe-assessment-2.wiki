@@ -178,4 +178,38 @@ function localScope(){
 console.log(b) // cannot log b because it is defined in local scope
 ```
 
+### Scope in my own project
+In the example below you can see that the import global variables can be used inside the `class`. But I cannot use the methods and properties of the class outside the class. Unless i have initialized it with the `new` keyword.
+
+_**Link:** https://github.com/LaupWing/Project-Tech/blob/a267613ed83a1f1d4bc689d28fcab6518a1447e4/App/public/scripts/signup-parts/progress-bar.js#L1_
+```js
+
+import {checkDone, initValueChecks}     from './utils/utils.js'
+import Warning from './FieldCheck/ProgressWarning.js'
+import ProgressChecker from './utils/ProgressChecker.js'
+
+export default class ProgressBar{
+    constructor(){
+        this.warning   = new Warning()
+        this._bars     = document.querySelectorAll('.bar')
+        this._fields   = Array.from(document.querySelectorAll('.field'))
+        this._buttons  = document.querySelectorAll('form button')
+        this.inputs    = document.querySelectorAll('input')
+        this._progress = new ProgressChecker('mobile')
+        checkDone(this._bars)
+        initValueChecks()
+        this._fields.forEach(field=>
+            field.addEventListener('transitionend', checkDone.bind(this, this._bars))
+        )
+        this.inputs.forEach(input=>input.addEventListener('input', 
+            this._progress.checkInput.bind(this._progress))
+        ) 
+        this._bars.forEach(bar=>bar.addEventListener('click', this.checkWarning.bind(this)))
+    }
+    checkWarning(e){
+        this.warning.checkField(document.querySelector(`.step.${e.currentTarget.classList[1]}`))
+    }
+}
+```
+
  
