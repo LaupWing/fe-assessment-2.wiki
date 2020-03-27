@@ -211,5 +211,6 @@ export default class ProgressBar{
     }
 }
 ```
-
- 
+#### Sources 
+* LearnCode.academy. (2014b, July 24). Javascript Scope Tutorial - What Makes Javascript Weird...and Awesome Pt 4. Retrieved from https://www.youtube.com/watch?v=SBwoFkRjZvE
+* Scope. (2020, February 12). Retrieved from https://developer.mozilla.org/en-US/docs/Glossary/Scope
