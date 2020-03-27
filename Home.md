@@ -240,3 +240,39 @@ document.querySelector('#fakebox-input').addEventListener('click', test)
 
 function test (){console.log(this)} // this is now the #fakebox-input element
 ```
+### Context in my project
+In my code below  I haved the `bind` keyword to bind the `this` context back to the current class instance the code is running in. The reason why i have done that is because the `this` context will change whenever it is used inside a event listener. 
+
+_**class:** the class blueprint_
+```js
+export default class ProgressHearth{
+    constructor(){
+        this.warning         = new Warning()
+        this.stepsContainer  = document.querySelector('.progress')
+        this.inputs          = document.querySelectorAll('input')
+        this._svgs           = document.querySelectorAll('.step svg')
+        this.steps           = document.querySelectorAll('.step')
+        this._fields         = Array.from(document.querySelectorAll('.field'))
+        this._progress       = new ProgressChecker('desktop')
+        checkDone(this._svgs)
+        this._fields.forEach(field=>
+            field.addEventListener('transitionend', checkDone.bind(this, this._svgs))
+        )
+        this.inputs.forEach(input=>input.addEventListener('input', 
+            this._progress.checkInput.bind(this._progress))
+        ) 
+        this.steps.forEach(step=>step.addEventListener('click', this.checkWarning.bind(this))) 
+        initValueChecks()
+    }
+    checkWarning(e){
+        this.warning.checkField(e.target.closest('.step'))
+    }
+}
+```
+
+_**change context:** changing the context of the function by binding_
+```js
+this._fields.forEach(field=>
+      field.addEventListener('transitionend', checkDone.bind(this, this._svgs))
+)
+```
