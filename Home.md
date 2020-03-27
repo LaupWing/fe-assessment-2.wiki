@@ -96,7 +96,7 @@ test()
 console.log(x) // this is possible because x is used without ever delaring it, therefore the eninge created this var in global
 ```
 ### Hoisting in my own project
-In my projects I use hoisting to keep my code clean and structural. I always save my functions in an variable aka functions expressions. So that i am forces to first declare my functions before using them, and declare all my variables that i will use on the top as you can see.
+In my projects I use hoisting to keep my code clean and structural. I always save my functions in an variable aka functions expressions. So that i am forced to first declare my functions before using them. I also declare all my global variables on the top of the document so that everyone immediatly sees what the global variables are.
 
 _**Link:** https://github.com/LaupWing/Project-Tech/blob/a267613ed83a1f1d4bc689d28fcab6518a1447e4/App/public/scripts/app.js#L1_
 ```js
