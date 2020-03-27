@@ -5,7 +5,18 @@ Here you can find my documentation about the diffrent javascript concepts for th
 > When I'm single, I want to signup for an dating site easily and give my preference, So i can find my true love.
 
 ## Table of contents
-
+* [Hoisting](#hoisting)
+  * [Hoisting: functions](#hoisting-functions)
+  * [Hoisting: var](#hoisting-var)
+  * [Hoisting: using un declared variables](#hoisting-using-un-declared-variables)
+  * [Hoisting in my own project](#hoisting-in-my-own-project)
+  * [Sources Hoisting](#sources-hoisting)
+* [Scope](#scope)
+  * [Global Scope](#global-scope)
+  * [Local Scope](#local-scope)
+  * [Scope in my own project](#scope-in-my-own-project)
+  * [Sources Scope](#sources-scope)
+* [Context](#context)
 ## Hoisting
 The real world definition of hoisting is to "raise" something. Well in javascript is hoisting something equalivant to that. Code usually read from top of the document to the bottom. So if you use some variable that is defined below where you use it at, it will cause you an error. 
 
@@ -127,7 +138,7 @@ const init = ()=>{
 init()
 ```
 
-#### Sources
+#### Sources Hoisting
 * _Hoisting. (2020, March 9). Retrieved from https://developer.mozilla.org/en-US/docs/Glossary/Hoisting_
 * _Colt Steele. (2018, December 6). WTF Is JavaScript Variable Hoisting. Retrieved from https://www.youtube.com/watch?v=j-9_15QBW2s_
 * _Steve Griffith. (2019, September 24). Hoisting with var vs let (and const). Retrieved from https://www.youtube.com/watch?v=cHyydUnsaWI_
@@ -211,7 +222,7 @@ export default class ProgressBar{
     }
 }
 ```
-#### Sources 
+#### Sources Scope
 * _LearnCode.academy. (2014b, July 24). Javascript Scope Tutorial - What Makes Javascript Weird...and Awesome Pt 4. Retrieved from https://www.youtube.com/watch?v=SBwoFkRjZvE_
 * _Scope. (2020, February 12). Retrieved from https://developer.mozilla.org/en-US/docs/Glossary/Scope_
 
