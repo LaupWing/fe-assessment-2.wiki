@@ -240,6 +240,17 @@ document.querySelector('#fakebox-input').addEventListener('click', test)
 
 function test (){console.log(this)} // this is now the #fakebox-input element
 ```
+
+### `bind`, `call` and `apply`
+By using the `bind`, `call` and `apply` javascript methods you can change the context of this by passing the context you want to use in the first parameter of these methods.
+
+_**bind:** change context of this_
+```js
+const obj = {
+   text: function(){ console.log(this)} // this is now the current object
+}
+document.querySelector('#fakebox-input').addEventListener('click', test.bind(obj))
+```
 ### Context in my project
 In my code below  I haved the `bind` keyword to bind the `this` context back to the current class instance the code is running in. The reason why i have done that is because the `this` context will change whenever it is used inside a event listener. 
 
