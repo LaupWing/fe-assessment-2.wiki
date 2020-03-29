@@ -286,7 +286,7 @@ document.querySelector('#fakebox-input').addEventListener('click', test.bind(obj
 ### Context in my project
 In my code below  I haved the `bind` keyword to bind the `this` context back to the current class instance the code is running in. The reason why i have done that is because the `this` context will change whenever it is used inside a event listener. 
 
-_*Link:** https://github.com/LaupWing/Project-Tech/blob/a267613ed83a1f1d4bc689d28fcab6518a1447e4/App/public/scripts/signup-parts/progress-hearth.js#L5_
+_**Link:** https://github.com/LaupWing/Project-Tech/blob/a267613ed83a1f1d4bc689d28fcab6518a1447e4/App/public/scripts/signup-parts/progress-hearth.js#L5_
 ```js
 export default class ProgressHearth{
     constructor(){
