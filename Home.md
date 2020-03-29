@@ -22,6 +22,12 @@ Here you can find my documentation about the diffrent javascript concepts for th
   * [`this` in the event function](#this-in-the-event-function)
   * [`bind`, `call` and `apply`](#bind-call-and-apply)
   * [Context in my project](#context-in-my-project)
+
+## Closure
+
+### Sources closure
+Web Dev Simplified. (2019, December 3). Learn Closures In 7 Minutes. Retrieved from https://www.youtube.com/watch?v=3a0I8ICR1Vg
+
 ## Hoisting
 The real world definition of hoisting is to "raise" something. Well in javascript is hoisting something equalivant to that. Code usually read from top of the document to the bottom. So if you use some variable that is defined below where you use it at, it will cause you an error. 
 
