@@ -24,6 +24,7 @@ Here you can find my documentation about the diffrent javascript concepts for th
   * [Context in my project](#context-in-my-project)
 
 ## Closure
+A closure is created everytime you create an function. Creating a function enclosed the variables so that the outside scope cant reference to that variable. Only functions within that function can access the variables.
 
 ### Sources closure
 Web Dev Simplified. (2019, December 3). Learn Closures In 7 Minutes. Retrieved from https://www.youtube.com/watch?v=3a0I8ICR1Vg
