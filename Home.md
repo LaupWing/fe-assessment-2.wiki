@@ -5,6 +5,7 @@ Here you can find my documentation about the diffrent javascript concepts for th
 > When I'm single, I want to signup for an dating site easily and give my preference, So i can find my true love.
 
 ## Table of contents
+* [Progressive Enhancement](https://github.com/LaupWing/fe-assessment-2/blob/master/docs/README.md)
 * [Hoisting](#hoisting)
   * [Hoisting: functions](#hoisting-functions)
   * [Hoisting: var](#hoisting-var)
