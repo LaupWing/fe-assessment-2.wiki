@@ -353,3 +353,4 @@ this._fields.forEach(field=>
 
 ### Sources Context
 * _302 Found. (n.d.). Retrieved March 31, 2020, from https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786_
+* _LearnCode.academy. (2014c, July 25). Javascript Context Tutorial - What makes Javascript Weird...and Awesome Pt5. Retrieved from https://www.youtube.com/watch?v=fjJoX9F_F5g&t=_
