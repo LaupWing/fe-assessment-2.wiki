@@ -6,6 +6,10 @@ Here you can find my documentation about the diffrent javascript concepts for th
 
 ## Table of contents
 * [Progressive Enhancement](https://github.com/LaupWing/fe-assessment-2/blob/master/docs/README.md)
+* [Closure](#closure)
+  * [Closure Functions within Functions](#closure-functions-within-functions)
+  * [Closure in my project](#closure-in-my-project)
+  * [Sources Closure](#sources-closure)
 * [Hoisting](#hoisting)
   * [Hoisting: functions](#hoisting-functions)
   * [Hoisting: var](#hoisting-var)
