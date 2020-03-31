@@ -350,3 +350,6 @@ this._fields.forEach(field=>
       field.addEventListener('transitionend', checkDone.bind(this, this._svgs))
 )
 ```
+
+### Sources Context
+* _302 Found. (n.d.). Retrieved March 31, 2020, from https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786_
