@@ -38,7 +38,7 @@ console.log(enclosed) // error
 ### Closure Functions within Functions
 When you pass in a argument in a function, the inner functions will have acces to that variable (But not vice versa!!). Even when you passed the argument a much sooner in the outer function the inner function will still have acces to that argument, because the javascript engine will remember that argument.
 
-_**Memory:** Initial function argument will be rememberd_
+_**Memory:** Outter function argument will be rememberd_
 ```js
 function outerFunction(arg1){
   return function innerFunction(arg2){
