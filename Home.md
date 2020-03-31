@@ -53,6 +53,15 @@ const outer = outerFunction("outer argument")
 const inner = outer("inner argument") // in the console you will see "outer argument inner argument"
 ```
 
+### Closure in my project
+In the function below the build in `querySelector` method has acces to the agrument of the outer function named `applyTransitions`.
+
+_**Link:** https://github.com/LaupWing/fe-assessment-2/blob/83536c1898585c83082ccf0125d1fc5b286506bc/main.js#L21_
+```js
+function applyTransitions(el) {
+    document.querySelectorAll(el).forEach(x => x.style.transition = 'all .5s')
+}
+```
 ### Sources closure
 * _Web Dev Simplified. (2019, December 3). Learn Closures In 7 Minutes. Retrieved from https://www.youtube.com/watch?v=3a0I8ICR1Vg_
 
